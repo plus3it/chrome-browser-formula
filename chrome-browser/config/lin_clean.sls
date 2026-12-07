@@ -12,7 +12,7 @@ Clean DNF Cache:
     - onchanges:
       - pkgrepo: 'Nuke Chrome DNF repository-definition'
 
-Ensure Dekstop Icon File is gone:
+Ensure Desktop Icon File is gone:
   file.absent:
     - name: '/usr/local/share/applications/google-chrome.desktop'
 
