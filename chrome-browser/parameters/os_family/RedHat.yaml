@@ -14,5 +14,4 @@
 values:
   pkg:
     name: google-chrome-stable
-    private_repo_def: None
 ...

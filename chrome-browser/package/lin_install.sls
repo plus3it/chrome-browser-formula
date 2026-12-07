@@ -7,4 +7,4 @@
 
 Install Chrome RPM:
   pkg.installed:
-    - name: '{{ chrome.pkg.release_family }}'
+    - name: '{{ chrome.pkg.name }}'

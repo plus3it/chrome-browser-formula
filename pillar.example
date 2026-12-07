@@ -8,7 +8,6 @@ chrome-browser:
       {%- if grains.os_family == "RedHat" %}
       name: 'google-chrome-beta'                # Type of chrome-installation when using public dnf repositories
       private_repo_def: ''                      # Content of dnf repo-def is not using public
-      release_family: ''                        # Type of chrome-installation when using public dnf repositories
       {%- elif grains.os_family == "Windows" %}
       name: 'Google Chrome'                     # Package Name in host-registry
       version: ''                               # Not yet implemented (to support MSI-installer)
