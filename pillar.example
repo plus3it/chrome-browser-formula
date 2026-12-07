@@ -11,7 +11,6 @@ chrome-browser:
       {%- elif grains.os_family == "Windows" %}
       name: 'Google Chrome'                     # Package Name in host-registry
       version: ''                               # Not yet implemented (to support MSI-installer)
-      uninstaller: ''                           # Not yet implemented (to support MSI-installer)
       {%- endif %}
     policy_extras:                              # Policy-related settings
       archive_root: ''
