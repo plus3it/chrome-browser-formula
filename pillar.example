@@ -2,7 +2,6 @@
 # vim: ft=yaml
 chrome-browser:
   lookup:
-    extra_files: {}                             # Not yet implemented
     pkg:                                        # Package-related settings
       installer_uri: ''                         # URI to fetch installer-archive from
       {%- if grains.os_family == "RedHat" %}
@@ -10,13 +9,11 @@ chrome-browser:
       private_repo_def: ''                      # Content of dnf repo-def is not using public
       {%- elif grains.os_family == "Windows" %}
       name: 'Google Chrome'                     # Package Name in host-registry
-      version: ''                               # Not yet implemented (to support MSI-installer)
       {%- endif %}
     policy_extras:                              # Policy-related settings
       archive_root: ''
-      policy_archive: ''                        # location of Chrome policy files (see .../default.yaml)
-      policy_files: {}                          # Policy files to install (see .../os_family/Windows.yaml)
-      registry_keys: []                         # Registry keys to set (see .../os_family/Windows.yaml)
+      policy_files: {}                          # Policy files to install (see .../os_family/Windows.yaml.jinja)
+      registry_keys: []                         # Registry keys to set (see .../os_family/Windows.yaml.jinja)
       settings:                                 # See:
         chrome_homepage: ''                     # * https://support.google.com/chrome/a/answer/7655796
         home_page: ''                           # * https://chromeenterprise.google/policies/
