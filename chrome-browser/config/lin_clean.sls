@@ -1,9 +1,6 @@
 # -*- coding: utf-8 -*-
 # vim: ft=sls
 
-{#- Get the `tplroot` from `tpldir` #}
-{%- set tplroot = tpldir.split('/')[0] %}
-{%- from tplroot ~ "/map.jinja" import mapdata as chrome with context %}
 {%- set repo_name = 'google-chrome' %}
 
 Clean DNF Cache:
@@ -12,7 +9,7 @@ Clean DNF Cache:
     - onchanges:
       - pkgrepo: 'Nuke Chrome DNF repository-definition'
 
-Ensure Dekstop Icon File is gone:
+Ensure Desktop Icon File is gone:
   file.absent:
     - name: '/usr/local/share/applications/google-chrome.desktop'
 

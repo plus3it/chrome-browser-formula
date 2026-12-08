@@ -9,8 +9,6 @@ values:
     installer_uri: ''
     name: chrome
     private_repo_def: ''
-    release_family: ''
-    uninstaller: ''
   policy_extras:
     archive_root: ''
     policy_archive: 'https://dl.google.com/dl/edgedl/chrome/policy/policy_templates.zip'

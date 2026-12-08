@@ -19,13 +19,13 @@ $VDir = Get-ChildItem -Path $ChromePath | Where-Object { $_.Name -match '^\d' } 
 if ($VDir) {
     $VerPath = Join-Path -Path $ChromePath -ChildPath $VDir.Name
     $Setup = Join-Path -Path $VerPath -ChildPath "Installer\setup.exe"
-    
+
     if ( Test-Path $Setup ) {
         Write-Output "Found uninstaller (setup utility) at '$Setup'"
         Write-Output "Uninstalling version $( $VDir.Name )..."
         $Proc = Start-Process "$Setup" -ArgumentList '--uninstall --multi-install --chrome --system-level --force-uninstall' -Wait -PassThru
         $Proc.WaitForExit()
-        
+
         # FINAL VERIFICATION
         if ( -not ( Test-Path $ChromeExe ) ) {
             Write-Output "State: Success"

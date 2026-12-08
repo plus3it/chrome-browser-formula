@@ -17,7 +17,7 @@ jobs:
         salt_state:
           - chrome-browser
         salt_pillar_root:
-          - ./tests/pillar/test-linux-main
+          - ./tests/pillar/test-chrome-browser
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}
@@ -34,7 +34,7 @@ jobs:
         salt_state:
           - chrome-browser
         salt_pillar_root:
-          - ./tests/pillar/test-main
+          - ./tests/pillar/test-chrome-browser
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}

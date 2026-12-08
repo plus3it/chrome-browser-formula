@@ -1,7 +1,7 @@
 chrome-browser-formula
 ==================
 
-A SaltStack formula designed to install and configure Google's [Chrome Browser](https://www.google.com/chrome). 
+A SaltStack formula designed to install and configure Google's [Chrome Browser](https://www.google.com/chrome).
 
 It is primarily expected that this formula will be run via [P3](https://www.plus3it.com/)'s "[watchmaker](https://watchmaker.readthedocs.io/en/stable/)" framework.
 
@@ -41,7 +41,7 @@ Executes _just_ the `config` state to install/configure the Chrome policy files
 
 ### chrome-browser.config.clean
 
-Executes _just_ the `config` state to uninstall the Chrome policy files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
+Executes _just_ the `config.clean` state to uninstall the Chrome policy files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
 
 
 
